@@ -1,7 +1,7 @@
 | Feature                                     | Free Plan                   | Aqua                                               |
 |---------------------------------------------|-----------------------------|----------------------------------------------------|
 | Cool Badge                                  | Nope!                       | Yes! It levels with the length of your membership. |
-| PB Replays                                  | 1 Replay                    | 10 Replays                                         |
+| PB Replays                                  | 5 Replays                   | 25 Replays                                         |
 | Avatar History                              | Nope!                       | Up to 5 avatars saved                              |
 | Offline Sync                                | Nope!                       | Sync your progress, even when offline!             |
 | Online Levels                               | Up to 10                    | Up to 100 online levels                            |
