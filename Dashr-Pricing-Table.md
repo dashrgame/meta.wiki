@@ -9,3 +9,5 @@
 | Storage Limit                               | 16MB for avatar and tiles   | 250MB for avatar(s) and tiles                      |
 | Warm, fuzzy feeling for supporting Dashr    | Nope!                       | Of course!                                         |
 | **Price**                                   | **Free**                    | **AUD$2 / month** or **AUD$20 / year**             |
+
+*Note:* The overall storage limit applies to the avatar(s) and tiles. If you reach your storage limit and haven't reached your avatar or tile limit, the storage limit takes precedence.
